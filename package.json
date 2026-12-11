@@ -1,0 +1,7 @@
+{
+  "name": "officeparser-stacked-cell-numbers-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "repro": "node repro.mjs" },
+  "dependencies": { "officeparser": "8.9.0" }
+}
