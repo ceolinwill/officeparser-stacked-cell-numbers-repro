@@ -39,3 +39,5 @@ A real case: the question-count tables on page 50 of the [2025 YKS candidate gui
 ## Environment
 
 officeparser 8.9.0 (latest), Node 24.22 and 26, macOS arm64.
+
+Reported upstream: https://github.com/harshankur/officeParser/issues/170
